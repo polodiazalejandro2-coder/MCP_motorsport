@@ -1,5 +1,5 @@
 # MCP_motorsport
-
+## Estructura del proyecto
 nom-repo/
 ├── index.html          página principal (tiene que llamarse así)
 ├── pagina2.html
@@ -13,3 +13,4 @@ nom-repo/
 ├── docs/
 │   └── captures/       imágenes para la memoria
 └── README.md           memoria de diseño
+## Pasos realizados para pasar nuestro Figma a codigo
