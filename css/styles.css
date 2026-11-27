@@ -121,9 +121,33 @@ footer {
     font-size: var(--text-intro-mobile);
 }
 
-.hero img {
-    grid-area: image;
-    width: 100%;
+.hero .hero-title-logo {
+    display: none;
+}
+
+@media (width < 42rem) {
+    .theme-f1 .hero {
+        grid-template-areas:
+            "image"
+            "intro";
+    }
+
+    .theme-f1 .hero h1 {
+        grid-area: image;
+        z-index: 1;
+        align-self: start;
+        width: 75%;
+        padding: var(--space-4);
+    }
+
+    .theme-f1 .hero-title-text {
+        display: none;
+    }
+
+    .theme-f1 .hero .hero-title-logo {
+        display: block;
+        width: 100%;
+    }
 }
 
 /* Secciones y tarjetas */
