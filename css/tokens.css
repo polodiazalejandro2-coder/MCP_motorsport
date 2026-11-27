@@ -1,0 +1,62 @@
+:root {
+    --color-background: #F5F5F4;
+    --color-background-alt: #0D0B0A;
+    --color-text-accent-f1: #890918;
+    --color-text-accent-rally: #BB4D00;
+    --color-logo-f1: #E10600;
+    --color-logo-rally: #FFB900;
+    --color-complement-f1: #15151E;
+    --color-complement-rally: #79716B;
+    --font-heading: "Barlow Condensed", sans-serif;
+    --font-body: "Manrope", sans-serif;
+    --text-section-title-desktop: 4.5rem;
+    --line-height-section-title-desktop: 1;
+    --text-section-title-mobile: 3.25rem;
+    --line-height-section-title-mobile: 1.03846;
+    --text-intro-mobile: 1rem;
+    --text-intro-desktop: 1.125rem;
+    --line-height-intro: 1.625;
+    --text-card-description: 0.875rem;
+    --line-height-card-description-mobile: 1.642857;
+    --line-height-card-description-desktop: 1.625;
+    --text-car-card-title-mobile: 1.625rem;
+    --text-car-card-title-desktop: 1.5rem;
+    --line-height-car-card-title: 2rem;
+    --text-driver-card-title: 1.875rem;
+    --line-height-driver-card-title: 1.2;
+    --text-hero-title-mobile: 5rem;
+    --text-hero-title-desktop: 8rem;
+    --line-height-hero-title: 1;
+    --letter-spacing-hero-title: -0.2rem;
+    --letter-spacing-section-title: -0.1125rem;
+    --text-year-range: 0.75rem;
+    --line-height-year-range-mobile: 1.5;
+    --line-height-year-range-desktop: 1.333333;
+    --letter-spacing-year-range: 0.075rem;
+    --font-weight-regular: 400;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --font-weight-extrabold: 800;
+    --font-weight-black: 900;
+    --space-4: 1rem;
+    /* 16 px */
+    --space-5: 1.25rem;
+    /* 20 px */
+    --space-6: 1.5rem;
+    /* 24 px */
+    --space-8: 2rem;
+    /* 32 px */
+    --space-10: 2.5rem;
+    /* 40 px */
+    --space-12: 3rem;
+    /* 48 px */
+    --space-28: 7rem;
+    /* 112 px */
+    --space-15: 3.75rem;
+    /* 60 px */
+    --space-17: 4.25rem;
+    /* 68 px */
+    --space-24: 6rem;
+    /* 96 px */
+
+}
