@@ -1,19 +1,27 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contacto | Motorsport</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=Manrope:wght@400;600;700;800&display=swap">
     <link rel="stylesheet" href="css/tokens.css">
     <link rel="stylesheet" href="css/styles.css">
+    <script src="js/menu.js" defer></script>
 </head>
-<body>
+
+<body class="theme-contact">
     <header>
         <nav aria-label="Navegación principal">
-            <ul>
-                <li><a href="index.html">F1</a></li>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+                Menú
+            </button>
+            <ul id="nav-links">
+                <li><a href="index.html" aria-current="page">F1</a></li>
                 <li><a href="rally.html">Rally</a></li>
-                <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
             </ul>
         </nav>
     </header>
@@ -47,4 +55,5 @@
         <p>© 2026 · DAW Alejandro Polo</p>
     </footer>
 </body>
+
 </html>

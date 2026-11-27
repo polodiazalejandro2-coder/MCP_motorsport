@@ -1,0 +1,409 @@
+/* Base y temas */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    --page-accent: var(--color-text-accent-f1);
+    --page-surface: var(--color-complement-f1);
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    background-color: var(--color-background);
+    color: var(--color-background-alt);
+    font-family: var(--font-body);
+    line-height: var(--line-height-intro);
+}
+
+.theme-rally {
+    --page-accent: var(--color-text-accent-rally);
+    --page-surface: var(--color-complement-rally);
+}
+
+main {
+    flex: 1;
+    min-width: 0;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin: 0;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-heading);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Navegación y pie */
+header,
+footer {
+    background-color: var(--color-background-alt);
+    color: var(--color-background);
+}
+
+header nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-4);
+    margin: 0;
+    padding: var(--space-4);
+    list-style: none;
+}
+
+header nav a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    color: inherit;
+    font-weight: var(--font-weight-bold);
+    text-decoration: none;
+}
+
+header nav a:hover,
+header nav a[aria-current="page"] {
+    text-decoration: underline;
+}
+
+footer {
+    padding: var(--space-6);
+    text-align: center;
+}
+
+/* Portada de F1 y Rally */
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+        "title"
+        "image"
+        "intro";
+    gap: var(--space-6);
+    align-items: center;
+    padding: var(--space-8) var(--space-4);
+    background-color: var(--color-background-alt);
+    color: var(--color-background);
+}
+
+.hero h1 {
+    grid-area: title;
+    font-size: var(--text-section-title-mobile);
+    font-weight: var(--font-weight-black);
+    line-height: var(--line-height-section-title-mobile);
+    overflow-wrap: anywhere;
+}
+
+.theme-rally .hero h1 {
+    font-size: var(--text-hero-title-mobile);
+    line-height: var(--line-height-hero-title);
+    letter-spacing: var(--letter-spacing-hero-title);
+}
+
+.hero p {
+    grid-area: intro;
+    max-width: 45ch;
+    font-size: var(--text-intro-mobile);
+}
+
+.hero img {
+    grid-area: image;
+    width: 100%;
+}
+
+/* Secciones y tarjetas */
+.cars,
+.drivers {
+    padding: var(--space-8) var(--space-4);
+}
+
+.drivers {
+    background-color: var(--color-background-alt);
+    color: var(--color-background);
+}
+
+.cars h2,
+.drivers h2 {
+    margin-bottom: var(--space-6);
+    font-size: var(--text-section-title-mobile);
+    font-weight: var(--font-weight-black);
+    line-height: var(--line-height-section-title-mobile);
+    letter-spacing: var(--letter-spacing-section-title);
+}
+
+.cars h2 {
+    color: var(--page-accent);
+}
+
+.car-list,
+.driver-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+}
+
+.car-list {
+    gap: var(--space-6);
+}
+
+.driver-list {
+    gap: var(--space-8);
+}
+
+.car-card,
+.driver-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    min-width: 0;
+    padding: var(--space-6);
+}
+
+.car-card {
+    background-color: var(--color-background-alt);
+    color: var(--color-background);
+}
+
+.driver-card {
+    background-color: var(--page-surface);
+    color: var(--color-background);
+}
+
+.car-card img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+}
+
+.driver-card img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+}
+
+.car-card h3 {
+    font-size: var(--text-car-card-title-mobile);
+    line-height: var(--line-height-car-card-title);
+}
+
+.driver-card h3 {
+    font-size: var(--text-driver-card-title);
+    line-height: var(--line-height-driver-card-title);
+}
+
+/* Contacto */
+.theme-contact main {
+    display: grid;
+    place-items: center;
+    padding: var(--space-8) var(--space-4);
+}
+
+.contact-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+    width: min(100%, 36rem);
+    min-width: 0;
+    padding: var(--space-6);
+    background-color: var(--color-background-alt);
+    color: var(--color-background);
+}
+
+.contact-card h1 {
+    font-size: var(--text-section-title-mobile);
+    line-height: var(--line-height-section-title-mobile);
+    overflow-wrap: anywhere;
+}
+
+.contact-form,
+.form-field {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form {
+    gap: var(--space-5);
+}
+
+.form-field {
+    gap: var(--space-4);
+}
+
+.form-field label {
+    font-weight: var(--font-weight-bold);
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form button {
+    min-height: 44px;
+    padding: var(--space-4);
+    border: 1px solid currentColor;
+    font: inherit;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    min-width: 0;
+    background-color: var(--color-background);
+    color: var(--color-background-alt);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    background-color: var(--page-accent);
+    color: var(--color-background);
+    font-weight: var(--font-weight-bold);
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    text-decoration: underline;
+}
+
+:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+}
+
+.contact-form input:focus-visible,
+.contact-form textarea:focus-visible {
+    outline-color: var(--color-background);
+}
+
+/* Pantallas medianas */
+@media (min-width: 42rem) {
+
+    header nav ul,
+    .hero,
+    .cars,
+    .drivers {
+        padding-inline: var(--space-8);
+    }
+
+    .hero {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        grid-template-areas:
+            "title image"
+            "intro image";
+    }
+
+    .contact-card {
+        padding: var(--space-10);
+    }
+}
+
+/* Escritorio */
+@media (min-width: 64rem) {
+
+    header nav ul,
+    .hero,
+    .cars,
+    .drivers {
+        padding-inline: var(--space-12);
+    }
+
+    .hero h1,
+    .contact-card h1,
+    .cars h2,
+    .drivers h2 {
+        font-size: var(--text-section-title-desktop);
+        line-height: var(--line-height-section-title-desktop);
+    }
+
+    .theme-rally .hero h1 {
+        font-size: var(--text-hero-title-desktop);
+    }
+
+    .hero p {
+        font-size: var(--text-intro-desktop);
+    }
+
+    .car-card h3 {
+        font-size: var(--text-car-card-title-desktop);
+    }
+
+    .theme-f1 .cars {
+        padding-block: var(--space-17) var(--space-24);
+    }
+
+    .theme-f1 .drivers {
+        padding-block: var(--space-15);
+    }
+
+    .theme-rally .cars,
+    .theme-rally .drivers {
+        padding-block: var(--space-28);
+    }
+}
+
+.menu-toggle {
+    display: none;
+}
+
+@media (width < 42rem) {
+    .nav-ready .menu-toggle {
+        display: block;
+        min-width: 44px;
+        min-height: 44px;
+        margin: var(--space-4);
+        padding-inline: var(--space-4);
+        border: 1px solid currentColor;
+        background-color: transparent;
+        color: inherit;
+        font: inherit;
+        cursor: pointer;
+    }
+
+    header .nav-ready #nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    header .nav-ready .menu-toggle[aria-expanded="true"]+#nav-links {
+        display: flex;
+        animation: menu-open 200ms ease-out;
+    }
+
+    header .nav-ready #nav-links a {
+        width: 100%;
+        justify-content: flex-start;
+    }
+}
+
+@keyframes menu-open {
+    from {
+        opacity: 0;
+        transform: translateY(-0.25rem);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    header .nav-ready .menu-toggle[aria-expanded="true"]+#nav-links {
+        animation: none;
+    }
+}
