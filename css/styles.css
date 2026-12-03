@@ -295,6 +295,10 @@ footer {
     resize: vertical;
 }
 
+.theme-contact :is(#nombre, #mensaje) {
+    border-color: var(--color-contact-field-border);
+}
+
 .theme-contact #correo {
     min-height: 50px;
     border-color: var(--color-contact-email-border);
