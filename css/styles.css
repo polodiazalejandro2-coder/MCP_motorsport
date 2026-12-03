@@ -295,6 +295,60 @@ footer {
     resize: vertical;
 }
 
+.theme-contact #correo {
+    min-height: 50px;
+    border-color: var(--color-contact-email-border);
+    border-radius: 5px;
+    background-color: var(--color-contact-email-surface);
+    caret-color: var(--color-contact-button);
+    line-height: 1.4;
+}
+
+.theme-contact #correo::placeholder {
+    color: var(--color-contact-email-placeholder);
+    opacity: 1;
+}
+
+.theme-contact #correo:hover {
+    border-color: var(--color-contact-email-hover);
+}
+
+.theme-contact #correo:focus-visible {
+    outline: 3px solid var(--color-background);
+    outline-offset: 3px;
+}
+
+.theme-contact #correo:is(:active, :focus:not(:placeholder-shown)) {
+    border-color: var(--color-contact-button);
+}
+
+.theme-contact #correo:disabled {
+    border-color: var(--color-contact-email-disabled-border);
+    background-color: var(--color-contact-email-disabled);
+    cursor: not-allowed;
+}
+
+.theme-contact .form-error {
+    display: none;
+    color: var(--color-contact-email-error);
+    font-size: var(--text-card-description);
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.theme-contact .form-error a {
+    color: inherit;
+}
+
+.theme-contact :is(#correo, #nombre, #mensaje):invalid:user-invalid {
+    border-color: var(--color-contact-email-error);
+    box-shadow: inset 0 0 0 1px var(--color-contact-email-error);
+}
+
+.theme-contact :is(#correo, #nombre, #mensaje):invalid:user-invalid + .form-error {
+    display: block;
+}
+
 .theme-contact .form-checkbox {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr);
@@ -310,17 +364,44 @@ footer {
     accent-color: var(--color-contact-button);
 }
 
-.theme-contact .contact-form button {
-    border-color: var(--color-contact-button);
+.theme-contact .contact-form button[type="submit"] {
+    --button-color: var(--color-contact-button);
+
+    min-height: 52px;
+    border-color: var(--button-color);
     border-radius: 0.5rem;
-    background-color: var(--color-contact-button);
+    background-color: var(--button-color);
     color: var(--color-background-alt);
     font-weight: var(--font-weight-bold);
     cursor: pointer;
+    transition: background-color 200ms, border-color 200ms, box-shadow 200ms;
 }
 
-.theme-contact .contact-form button:hover {
-    text-decoration: underline;
+.theme-contact .contact-form button[type="submit"]:hover:not(:disabled) {
+    --button-color: var(--color-contact-button-hover);
+}
+
+.theme-contact .contact-form button[type="submit"]:focus-visible {
+    outline: 3px solid var(--color-background);
+    outline-offset: 3px;
+}
+
+.theme-contact .contact-form button[type="submit"]:active:not(:disabled) {
+    --button-color: var(--color-contact-button-active);
+
+    box-shadow: inset 0 2px 3px rgb(0 0 0 / 35%);
+}
+
+.theme-contact .contact-form button[type="submit"]:disabled {
+    --button-color: var(--color-contact-button-disabled);
+
+    cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .theme-contact .contact-form button[type="submit"] {
+        transition: none;
+    }
 }
 
 :focus-visible {
