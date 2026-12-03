@@ -232,74 +232,94 @@ footer {
 /* Contacto */
 .theme-contact main {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     place-items: center;
-    padding: var(--space-8) var(--space-4);
+    padding: var(--space-12) var(--space-4);
+    background: var(--color-background-alt) url("../img/contacto-bg.png") center / cover no-repeat;
 }
 
-.contact-card {
+.theme-contact .contact-card {
     display: flex;
     flex-direction: column;
     gap: var(--space-6);
     width: min(100%, 36rem);
     min-width: 0;
     padding: var(--space-6);
-    background-color: var(--color-background-alt);
+    border: 1px solid var(--color-contact-border);
+    border-radius: var(--space-5);
+    background-color: var(--color-contact-surface);
     color: var(--color-background);
 }
 
-.contact-card h1 {
-    font-size: var(--text-section-title-mobile);
+.theme-contact .contact-card h1 {
+    font-family: var(--font-body);
+    font-size: 2.25rem;
     line-height: var(--line-height-section-title-mobile);
     overflow-wrap: anywhere;
 }
 
-.contact-form,
-.form-field {
+.theme-contact .contact-form,
+.theme-contact .form-field {
     display: flex;
     flex-direction: column;
 }
 
-.contact-form {
+.theme-contact .contact-form {
     gap: var(--space-5);
 }
 
-.form-field {
-    gap: var(--space-4);
+.theme-contact .form-field {
+    gap: calc(var(--space-4) / 2);
 }
 
-.form-field label {
-    font-weight: var(--font-weight-bold);
+.theme-contact .form-field label {
+    font-size: var(--text-card-description);
 }
 
-.contact-form input,
-.contact-form textarea,
-.contact-form button {
+.theme-contact .contact-form :is(input:not([type="checkbox"]), textarea, button) {
     min-height: 44px;
-    padding: var(--space-4);
-    border: 1px solid currentColor;
+    padding: calc(var(--space-6) / 2) var(--space-4);
+    border: 1px solid var(--color-contact-border);
+    border-radius: 0.375rem;
     font: inherit;
 }
 
-.contact-form input,
-.contact-form textarea {
+.theme-contact .contact-form :is(input:not([type="checkbox"]), textarea) {
     width: 100%;
     min-width: 0;
-    background-color: var(--color-background);
-    color: var(--color-background-alt);
+    background-color: var(--color-background-alt);
+    color: var(--color-background);
 }
 
-.contact-form textarea {
+.theme-contact .contact-form textarea {
     resize: vertical;
 }
 
-.contact-form button {
-    background-color: var(--page-accent);
-    color: var(--color-background);
+.theme-contact .form-checkbox {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: start;
+    gap: 0.5rem;
+    font-size: var(--text-card-description);
+}
+
+.theme-contact .form-checkbox input {
+    width: 1.125rem;
+    height: 1.125rem;
+    margin: 0.125rem 0 0;
+    accent-color: var(--color-contact-button);
+}
+
+.theme-contact .contact-form button {
+    border-color: var(--color-contact-button);
+    border-radius: 0.5rem;
+    background-color: var(--color-contact-button);
+    color: var(--color-background-alt);
     font-weight: var(--font-weight-bold);
     cursor: pointer;
 }
 
-.contact-form button:hover {
+.theme-contact .contact-form button:hover {
     text-decoration: underline;
 }
 
@@ -308,8 +328,7 @@ footer {
     outline-offset: 3px;
 }
 
-.contact-form input:focus-visible,
-.contact-form textarea:focus-visible {
+.theme-contact .contact-form :focus-visible {
     outline-color: var(--color-background);
 }
 
@@ -330,7 +349,7 @@ footer {
             "intro image";
     }
 
-    .contact-card {
+    .theme-contact .contact-card {
         padding: var(--space-10);
     }
 }
@@ -346,7 +365,6 @@ footer {
     }
 
     .hero h1,
-    .contact-card h1,
     .cars h2,
     .drivers h2 {
         font-size: var(--text-section-title-desktop);
@@ -429,5 +447,34 @@ footer {
 @media (prefers-reduced-motion: reduce) {
     header .nav-ready .menu-toggle[aria-expanded="true"]+#nav-links {
         animation: none;
+    }
+}
+
+@media (width < 42rem) {
+    .theme-rally .hero {
+        grid-template-areas:
+            "image"
+            "intro";
+    }
+
+    .theme-rally .hero>h1 {
+        grid-area: image;
+        align-self: end;
+        z-index: 1;
+        padding: var(--space-4);
+        text-transform: uppercase;
+        font-size: min(var(--text-hero-title-mobile), 14vw);
+    }
+
+    .theme-rally .hero>h1 span {
+        display: block;
+        color: var(--color-logo-rally);
+    }
+
+    .theme-rally .hero>img {
+        grid-area: image;
+        aspect-ratio: 4 / 5;
+        object-fit: cover;
+        filter: brightness(0.65);
     }
 }

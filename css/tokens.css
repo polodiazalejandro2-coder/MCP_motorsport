@@ -7,6 +7,9 @@
     --color-logo-rally: #FFB900;
     --color-complement-f1: #15151E;
     --color-complement-rally: #79716B;
+    --color-contact-surface: rgb(0 0 0 / 75%);
+    --color-contact-border: #8C7423;
+    --color-contact-button: #D4AE35;
     --font-heading: "Barlow Condensed", sans-serif;
     --font-body: "Manrope", sans-serif;
     --text-section-title-desktop: 4.5rem;
