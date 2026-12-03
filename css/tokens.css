@@ -7,6 +7,11 @@
     --color-logo-rally: #FFB900;
     --color-complement-f1: #15151E;
     --color-complement-rally: #79716B;
+    --color-nav-link-hover: #292523;
+    --color-nav-link-active: #403832;
+    --color-nav-link-active-shadow: rgb(0 0 0 / 38%);
+    --color-nav-toggle-surface: transparent;
+    --color-car-card-hover-border: #A89F96;
     --color-contact-surface: rgb(0 0 0 / 75%);
     --color-contact-border: #8C7423;
     --color-contact-field-border: #AA9041;
@@ -20,6 +25,7 @@
     --color-contact-button: #D4AE35;
     --color-contact-button-hover: #E1BC46;
     --color-contact-button-active: #B9972D;
+    --color-contact-button-active-shadow: rgb(0 0 0 / 35%);
     --color-contact-button-disabled: #9C8F6D;
     --font-heading: "Barlow Condensed", sans-serif;
     --font-body: "Manrope", sans-serif;
@@ -52,6 +58,9 @@
     --font-weight-bold: 700;
     --font-weight-extrabold: 800;
     --font-weight-black: 900;
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
     --space-4: 1rem;
     /* 16 px */
     --space-5: 1.25rem;

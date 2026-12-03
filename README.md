@@ -48,6 +48,11 @@ Los valores se definen en [css/tokens.css](css/tokens.css). En [css/styles.css](
 | `--color-logo-rally` | `#FFB900` | Amarillo de «del rally» en la portada móvil. Coincide con «Logo» en modo Rally. |
 | `--color-complement-f1` | `#15151E` | Fondo de las fichas de pilotos en F1. Coincide con «Complemento» en modo F1. |
 | `--color-complement-rally` | `#79716B` | Fondo de las fichas de pilotos en Rally. Coincide con «Complemento» en modo Rally. |
+| `--color-nav-link-hover` | `#292523` | Fondo del enlace de navegación bajo el puntero. |
+| `--color-nav-link-active` | `#403832` | Fondo del enlace de navegación durante la pulsación. |
+| `--color-nav-link-active-shadow` | `rgb(0 0 0 / 38%)` | Color de la sombra interior del enlace al pulsarlo. |
+| `--color-nav-toggle-surface` | `transparent` | Fondo transparente del botón móvil «Menú». |
+| `--color-car-card-hover-border` | `#A89F96` | Realce de borde al pasar el puntero por las tarjetas de coches, como en Renault R26. |
 | `--color-contact-surface` | `rgb(0 0 0 / 75%)` | Fondo oscuro semitransparente de la tarjeta de Contacto. |
 | `--color-contact-border` | `#8C7423` | Borde dorado de la tarjeta y borde base de los controles del formulario. |
 | `--color-contact-field-border` | `#AA9041` | Borde de Nombre y Mensaje con más contraste frente al fondo fotográfico. |
@@ -61,6 +66,7 @@ Los valores se definen en [css/tokens.css](css/tokens.css). En [css/styles.css](
 | `--color-contact-button` | `#D4AE35` | Amarillo base de «Enviar» y acento de la casilla y el campo de correo. El Default del botón en Figma usa `#D4AF37`. |
 | `--color-contact-button-hover` | `#E1BC46` | Fondo y borde de «Enviar» al pasar el puntero. |
 | `--color-contact-button-active` | `#B9972D` | Fondo y borde de «Enviar» al pulsarlo. |
+| `--color-contact-button-active-shadow` | `rgb(0 0 0 / 35%)` | Color de la sombra interior de «Enviar» al pulsarlo. |
 | `--color-contact-button-disabled` | `#9C8F6D` | Fondo y borde de «Enviar» desactivado. |
 
 Las referencias de color se comprobaron en la [paleta de Componentes](https://www.figma.com/design/dtE1oTYRgBYRNM88TkIdgs/Laboratorio?node-id=4-189), el [campo Correo electrónico](https://www.figma.com/design/dtE1oTYRgBYRNM88TkIdgs/Laboratorio?node-id=152-328) y el [botón Enviar](https://www.figma.com/design/dtE1oTYRgBYRNM88TkIdgs/Laboratorio?node-id=150-325). Los siete tokens del correo coinciden con los colores del campo en Figma, y los de Hover, Activo y Desactivado de «Enviar» coinciden con sus variantes.
@@ -107,6 +113,9 @@ Los dos tokens de interlineado de descripción, los cuatro de fechas y los pesos
 
 | Token | Valor | Función en el CSS |
 | --- | --- | --- |
+| `--space-1` | `0.25rem` (4 px) | Margen superior para alinear la casilla de novedades con la primera línea de su etiqueta. |
+| `--space-2` | `0.5rem` (8 px) | Separación entre etiqueta y control, y entre la casilla y el texto de novedades. |
+| `--space-3` | `0.75rem` (12 px) | Relleno vertical de los campos y el botón «Enviar». |
 | `--space-4` | `1rem` (16 px) | Margen lateral de Contacto, separación de la navbar y separación interna de las tarjetas. |
 | `--space-5` | `1.25rem` (20 px) | Separación entre grupos del formulario y radio de su tarjeta. El radio coincide con la tarjeta de `Mobile-Contacto`. |
 | `--space-6` | `1.5rem` (24 px) | Separación entre tarjetas de Coches y relleno interior de las tarjetas. |
